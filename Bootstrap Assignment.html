@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Job Application Portal</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        header {
+            background-color: green;
+            text-align: center;
+            padding: 15px;
+           
+        }
+
+        h2 {
+            text-align: center;
+        }
+        .form-container{
+            background-color: white;
+            width: 65%;
+            margin:auto;
+            padding: 20px;
+            border-radius: 12px;
+
+        }
+        body{
+            background-color: yellowgreen;
+            
+            
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Job Application Portal</h1>
+    </header><br><br>
+    <h2>Avaliable Job Position</h2>
+    <div class="container mt-3">
+        <table class="table table-striped table-hover">
+            <thead class="table-dark">
+                <tr>
+                    <th>Job Title</th>
+                    <th>Department</th>
+                    <th>Location</th>
+                    <th>Salary</th>
+                </tr>
+            </thead>
+            <tr>
+                <td>Web Developer</td>
+                <td>IT</td>
+                <td>New Yort</td>
+                <td>$80,000</td>
+            </tr>
+            <tr>
+                <td>Graphic Designer</td>
+                <td>Marketing</td>
+                <td>San Francisco</td>
+                <td>$70,000</td>
+            </tr>
+            <tr>
+                <td>Project Manager</td>
+                <td>Operations</td>
+                <td>Los Angeles</td>
+                <td>$90,000</td>
+            </tr>
+            <tr>
+                <td>HR Specialist</td>
+                <td>Human Resources</td>
+                <td>Chicago</td>
+                <td>$60,000</td>
+            </tr>
+        </table>
+    </div><br><br>
+
+    <h2>Apply Now</h2>
+    <div class=" form-container mb-5 mt-3">
+        
+        <form action="/action_page.php">
+            <div class="container">
+                <div class="mb-3">
+                    <label for="name" class="form-label fw-bold">Full Name:</label>
+                    <input type="name" class="form-control" id="name" placeholder="Enter your full name" name="name" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form label fw-bold">Email:</label>
+                    <input type="email" class="form-control" id="email" placeholder="Enter your email" name="email" required>
+                </div>
+                <div class="mb-3">
+                    <label for="position" class="form-label fw-bold">Position Applying For:</label>
+                    <select class="form-select" required id="position" name="position" required>
+                        <option value="Web Developer">Web Developer</option>
+                        <option value="Graphic Designer">Graphic Designer</option>
+                        <option value="Project Manager">Project Manager</option>
+                        <option value="HR Specialist">HR Specialist</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label for="upload" class="form-label fw-bold">Upload Resume:</label>
+                    <input type="file" class="form-control"  id="upload" required>
+                    
+                </div>
+                <div class="mb-3">
+                    <label for="cover" class="form-label fw-bold">Cover Letter:</label>
+                    <textarea class="form-control" rows="5" id="cover" name="letter" placeholder="Write your cover letter here..." required></textarea>
+                
+                </div>
+                <div class="d-grid">
+                    <button type="submit" class=" btn btn-danger fw-bold">Submit Application</button>
+                </div>
+            </div>
+        </form>
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    
+</body>
+
+</html>
